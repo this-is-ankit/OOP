@@ -14,5 +14,10 @@ public class Main {
         NiceCar car = new NiceCar();
         car.start();
         car.startMusic();
+        ElectricEngine e = new ElectricEngine();
+        car.upgradeEngine(e);
+
+        car.start();
+        car.startMusic();
     }
 }
