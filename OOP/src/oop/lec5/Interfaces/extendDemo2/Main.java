@@ -11,5 +11,6 @@ public class Main implements A, B{
         Main m = new Main();
         m.fun();
         m.greet();
+        A.greeting();
     }
 }
