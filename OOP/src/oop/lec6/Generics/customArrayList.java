@@ -63,5 +63,8 @@ public class customArrayList {
         list.set(1,55);
         System.out.println(list.size());
         System.out.println(list.toString());
+
+        ArrayList<String> list2 = new ArrayList<>();
+        list2.add("ddjd");
     }
 }
