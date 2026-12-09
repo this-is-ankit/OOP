@@ -53,7 +53,7 @@ public class customGenArrayList<T> {
 
     public static void main(String[] args) {
 //        ArrayList list = new ArrayList();
-        customGenArrayList list = new customGenArrayList();
+        customGenArrayList<Integer> list = new customGenArrayList<>();
         list.add(45);
         list.add(5);
         list.add(10);
